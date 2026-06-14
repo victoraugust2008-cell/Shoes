@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Sneaker Shop | Tenis de Marca Originales</title>
+    <title>Sneaker House | Tenis de Marca Originales</title>
 
     <!-- GOOGLE FONTS -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
@@ -26,6 +26,39 @@
     <!-- FAVICON -->
     <link rel="icon" type="image/png" sizes="32x32" href="img/logo.jpg">
 
+    <style>
+        /* WhatsApp Flotante */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 60px;
+            height: 60px;
+            background-color: #25D366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 9999;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+        }
+
+        .map-container {
+            margin-top: 15px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+    </style>
 </head>
 
 <body>
@@ -94,8 +127,6 @@
     <!-- BANNER -->
     <div class="swiper mainBanner">
         <div class="swiper-wrapper">
-            
-            <!-- Slide 1 -->
             <div class="swiper-slide">
                 <a href="#" class="banner-link">
                     <img src="banner/fb38b855ecc210125929aae87d659019.jpg" alt="Oferta 1">
@@ -105,7 +136,6 @@
                 </a>
             </div>
 
-            <!-- Slide 2 -->
             <div class="swiper-slide">
                 <a href="#" class="banner-link">
                     <img src="banner/d544a0a7afc96bda764cdb52924f8a52.jpg" alt="Oferta 2">
@@ -115,7 +145,6 @@
                 </a>
             </div>
 
-            <!-- Slide 3 -->
             <div class="swiper-slide">
                 <a href="#" class="banner-link">
                     <img src="banner/e556e77e40e1e60812320fdaac490e45.jpg" alt="Oferta 3">
@@ -124,10 +153,8 @@
                     </div>
                 </a>
             </div>
-
         </div>
 
-        <!-- Controles -->
         <div class="swiper-button-next"></div>
         <div class="swiper-button-prev"></div>
         <div class="swiper-pagination"></div>
@@ -153,8 +180,6 @@
             </h2>
 
             <div class="contenedor-dos">
-
-                <!-- PRODUCTO 1 -->
                 <div class="cuadro cuadro-grande">
                     <div class="imagen-placeholder">
                         <img src="img/img1.jpg" alt="Nike">
@@ -163,12 +188,9 @@
                     <p>
                         Air Force, Dunk, Jordan y las últimas ediciones limitadas.
                     </p>
-                    <a href="#" class="leer-mas">
-                        Ver más
-                    </a>
+                    <a href="#" class="leer-mas">Ver más</a>
                 </div>
 
-                <!-- PRODUCTO 2 -->
                 <div class="cuadro cuadro-grande">
                     <div class="imagen-placeholder">
                         <img src="img/2.jpg" alt="Adidas">
@@ -177,32 +199,23 @@
                     <p>
                         Yeezy, Samba, Ultraboost y las colaboraciones más exclusivas.
                     </p>
-                    <a href="#" class="leer-mas">
-                        Ver más
-                    </a>
+                    <a href="#" class="leer-mas">Ver más</a>
                 </div>
-
             </div>
 
-            <!-- PROMOCIONES -->
             <h2 class="titulo-seccion">
                 Promociones y Novedades
             </h2>
 
             <div class="contenedor-tres">
-
-                <!-- PROMO -->
                 <div class="cuadro cuadro-pequeno">
                     <div class="media-container">
                         <img src="img/3.jpg" alt="Promo">
                     </div>
                     <h4>Promo Jordan</h4>
-                    <p>
-                        Hasta 20% off en Jordan 1 y 4.
-                    </p>
+                    <p>Hasta 20% off en Jordan 1 y 4.</p>
                 </div>
 
-                <!-- VIDEO -->
                 <div class="cuadro cuadro-pequeno">
                     <div class="media-container">
                         <video controls>
@@ -211,22 +224,16 @@
                         </video>
                     </div>
                     <h4>Nuevos Lanzamientos</h4>
-                    <p>
-                        Llegaron las últimas Yeezy y Dunk Low.
-                    </p>
+                    <p>Llegaron las últimas Yeezy y Dunk Low.</p>
                 </div>
 
-                <!-- ACCESORIOS -->
                 <div class="cuadro cuadro-pequeno">
                     <div class="media-container">
                         <img src="img/4.jpg" alt="Accesorios">
                     </div>
                     <h4>Accesorios</h4>
-                    <p>
-                        Cajas, cordones, limpiadores y más.
-                    </p>
+                    <p>Cajas, cordones, limpiadores y más.</p>
                 </div>
-
             </div>
 
         </section>
@@ -244,6 +251,11 @@
                     <p>📍 Av. Central 404</p>
                     <p>📞 +52 993 123 4567</p>
                     <p>✉️ sneakerhouse@gmail.com</p>
+                    
+                    <a href="https://instagram.com/sneakerhouse" target="_blank" style="margin-top: 15px; display: inline-flex; align-items: center; gap: 8px; color: #fff;">
+                        <i class="fi fi-brands-instagram" style="font-size: 1.4rem;"></i>
+                        <span>@sneakerhouse</span>
+                    </a>
                 </div>
 
                 <!-- UBICACIÓN -->
@@ -251,7 +263,17 @@
                     <h4>Ubicación</h4>
                     <p>Villahermosa, Tabasco</p>
                     <p>México, CP 86000</p>
-                    <a href="#">Ver en Google Maps</a>
+                    
+                    <div class="map-container">
+                        <iframe 
+                            width="100%" 
+                            height="200" 
+                            style="border:0;" 
+                            loading="lazy" 
+                            allowfullscreen 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3865.123456789!2d-92. something!3d18. something!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDAwJzAwLjAiTiA5MsKwMDAnMDAuMCJX!5e0!3m2!1ses!2smx!4v123456789">
+                        </iframe>
+                    </div>
                 </div>
 
                 <!-- ENLACES -->
@@ -267,13 +289,16 @@
 
             </div>
 
-            <!-- COPYRIGHT -->
             <div class="footer-bottom">
-                &copy; 2026 Sneaker House.
-                Todos los derechos reservados.
+                &copy; 2026 Sneaker House. Todos los derechos reservados.
             </div>
         </div>
     </footer>
+
+    <!-- WHATSAPP FLOTANTE -->
+    <a href="https://wa.me/529931234567" class="whatsapp-float" target="_blank" title="Chatea con nosotros">
+        <i class="fi fi-brands-whatsapp"></i>
+    </a>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="banner.js"></script>
